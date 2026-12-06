@@ -28,9 +28,9 @@ Default: tangan kiri (dip direction = strike - 90). Bisa diganti ke tangan
 kanan di panel Settings.
 
 ## Pengembang
-Argyanto Fakhar Ghaly
-Danendra Alvaro Badriansyah
-Jonathan RC tampubolon
+Argyanto Fakhar Ghaly,
+Danendra Alvaro Badriansyah,
+Jonathan RC tampubolon,
 Febri Saputra
 - Teknik Geologi, Universitas Padjadjaran
 Dibantu oleh Claude (Anthropic)
